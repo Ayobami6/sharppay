@@ -68,3 +68,4 @@
 {"level":"FATAL","timestamp":"2026-02-22T05:35:43.114+0100","caller":"api/api.go:78","message":"Listen and serve error","error":"listen tcp :8282: bind: address already in use","stacktrace":"sharppay/cmd/api.(*APIServer).Start.func1\n\t/Users/ayo/Liberty/sharppay/cmd/api/api.go:78"}
 {"level":"INFO","timestamp":"2026-02-22T05:36:10.728+0100","caller":"middleware/logger.go:28","message":"Incoming request","source":"/api/v1/system/log","metadata":{"duration_ms":286.556352,"environment":"development","request_id":"","status_code":200}}
 {"level":"INFO","timestamp":"2026-02-22T05:53:48.751+0100","caller":"db/sqlite.go:27","message":"Successfully connected to SQLite database"}
+{"level":"info","ts":"2026-02-22T13:01:10.779+0100","caller":"middleware/logger.go:23","msg":"Incoming request","status":404,"method":"GET","path":"/sse","query":"","ip":"::1","user-agent":"curl/8.7.1","latency":0.002447874}

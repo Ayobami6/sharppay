@@ -5,6 +5,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"log"
+	"net/http"
 	"os"
 	"os/exec"
 	"strconv"
@@ -222,15 +223,52 @@ func runClient(toolName string, argsJSON string) {
 	}
 }
 
+func runSSEServer() {
+	services := initServices()
+	// ctx := context.Background()
+
+	server := mcp.NewServer(&mcp.Implementation{Name: "sharppay-mcp", Version: "1.0.0"}, nil)
+
+	mcp.AddTool(server, &mcp.Tool{
+		Name:        "getwalletbalance",
+		Description: "Get the current balance of a user's wallet using their email",
+	}, services.GetWalletBalance)
+
+	mcp.AddTool(server, &mcp.Tool{
+		Name:        "gettransactionhistory",
+		Description: "Get the transaction history of a user's wallet using their email",
+	}, services.GetTransactionHistory)
+
+	mcp.AddTool(server, &mcp.Tool{
+		Name:        "gettransactionstatus",
+		Description: "Get the status and details of a specific transaction for a user",
+	}, services.GetTransactionStatus)
+
+	handler := mcp.NewSSEHandler(func(request *http.Request) *mcp.Server {
+		return server
+	}, nil)
+
+	port := os.Getenv("MCP_PORT")
+	if port == "" {
+		port = "8081"
+	}
+
+	addr := fmt.Sprintf(":%s", port)
+	fmt.Printf("MCP SSE Server listening on %s\n", addr)
+	log.Fatal(http.ListenAndServe(addr, handler))
+}
+
 func main() {
 	if len(os.Args) < 2 {
-		fmt.Println("Usage: main [server|client]")
+		fmt.Println("Usage: main [server|client|sse]")
 		os.Exit(1)
 	}
 
 	switch os.Args[1] {
 	case "server":
 		runServer()
+	case "sse":
+		runSSEServer()
 	case "client":
 		if len(os.Args) < 4 {
 			fmt.Println("Usage: main client [toolName] [argsJSON]")
