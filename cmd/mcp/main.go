@@ -114,7 +114,7 @@ func (s *Services) GetTransactionHistory(ctx context.Context, req *mcp.CallToolR
 		}, nil, nil
 	}
 
-	history, err := s.txServ.GetHistory(ctx, user.ID)
+	history, err := s.txServ.GetHistory(ctx, user.ID, 0, 0, "", "")
 	if err != nil {
 		return &mcp.CallToolResult{
 			IsError: true,

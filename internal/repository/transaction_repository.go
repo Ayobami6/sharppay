@@ -27,10 +27,33 @@ func (r *transactionRepository) CreateWithTx(ctx context.Context, sqlTx *sql.Tx,
 	return sqlTx.QueryRowContext(ctx, query, tx.SenderWalletID, tx.ReceiverWalletID, tx.Amount, tx.Type, tx.Status, tx.Reference).Scan(&tx.ID, &tx.CreatedAt)
 }
 
-func (r *transactionRepository) GetByWalletID(ctx context.Context, walletID int) ([]model.Transaction, error) {
+func (r *transactionRepository) GetByWalletID(ctx context.Context, walletID int, limit, offset int, txType, status string) ([]model.Transaction, error) {
 	query := `SELECT id, sender_wallet_id, receiver_wallet_id, amount, type, status, reference, created_at 
-			  FROM transactions WHERE sender_wallet_id = ? OR receiver_wallet_id = ? ORDER BY created_at DESC`
-	rows, err := r.db.QueryContext(ctx, query, walletID, walletID)
+			  FROM transactions WHERE (sender_wallet_id = ? OR receiver_wallet_id = ?)`
+
+	args := []interface{}{walletID, walletID}
+
+	if txType != "" {
+		query += " AND type = ?"
+		args = append(args, txType)
+	}
+	if status != "" {
+		query += " AND status = ?"
+		args = append(args, status)
+	}
+
+	query += " ORDER BY created_at DESC"
+
+	if limit > 0 {
+		query += " LIMIT ?"
+		args = append(args, limit)
+	}
+	if offset > 0 {
+		query += " OFFSET ?"
+		args = append(args, offset)
+	}
+
+	rows, err := r.db.QueryContext(ctx, query, args...)
 	if err != nil {
 		return nil, err
 	}

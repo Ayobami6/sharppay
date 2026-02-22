@@ -51,7 +51,7 @@ func (s *APIServer) Start() {
 	authCtrl := controller.NewAuthController(authService)
 	walletCtrl := controller.NewWalletController(walletService)
 	transferCtrl := controller.NewTransferController(transferService)
-	txCtrl := controller.NewTransactionController(txService)
+	txCtrl := controller.NewTransactionController(txService, userRepo)
 	systemCtrl := controller.NewSystemController(systemService)
 
 	// Public Routes

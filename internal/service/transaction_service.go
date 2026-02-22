@@ -9,7 +9,7 @@ import (
 )
 
 type TransactionService interface {
-	GetHistory(ctx context.Context, userID int) ([]model.Transaction, error)
+	GetHistory(ctx context.Context, userID int, limit, offset int, txType, status string) ([]model.Transaction, error)
 	GetTransaction(ctx context.Context, userID int, txID int) (*model.Transaction, error)
 }
 
@@ -22,12 +22,12 @@ func NewTransactionService(walletRepo repository.WalletRepository, txRepo reposi
 	return &transactionService{walletRepo: walletRepo, txRepo: txRepo}
 }
 
-func (s *transactionService) GetHistory(ctx context.Context, userID int) ([]model.Transaction, error) {
+func (s *transactionService) GetHistory(ctx context.Context, userID int, limit, offset int, txType, status string) ([]model.Transaction, error) {
 	wallet, err := s.walletRepo.GetByUserID(ctx, userID)
 	if err != nil {
 		return nil, err
 	}
-	return s.txRepo.GetByWalletID(ctx, wallet.ID)
+	return s.txRepo.GetByWalletID(ctx, wallet.ID, limit, offset, txType, status)
 }
 
 func (s *transactionService) GetTransaction(ctx context.Context, userID int, txID int) (*model.Transaction, error) {

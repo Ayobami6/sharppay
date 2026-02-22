@@ -25,6 +25,6 @@ type WalletRepository interface {
 type TransactionRepository interface {
 	Create(ctx context.Context, tx *model.Transaction) error
 	CreateWithTx(ctx context.Context, sqlTx *sql.Tx, tx *model.Transaction) error
-	GetByWalletID(ctx context.Context, walletID int) ([]model.Transaction, error)
+	GetByWalletID(ctx context.Context, walletID int, limit, offset int, txType, status string) ([]model.Transaction, error)
 	GetByID(ctx context.Context, id int) (*model.Transaction, error)
 }
