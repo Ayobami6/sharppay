@@ -1,0 +1,70 @@
+{"level":"info","ts":"2026-02-22T02:22:57.057+0100","caller":"db/sqlite.go:27","msg":"Successfully connected to SQLite database"}
+{"level":"info","ts":"2026-02-22T02:22:57.149+0100","caller":"db/schema.go:49","msg":"Database schema initialized successfully"}
+{"level":"info","ts":"2026-02-22T02:22:57.407+0100","caller":"api/api.go:74","msg":"Server started","addr":":8080"}
+{"level":"fatal","ts":"2026-02-22T02:22:57.536+0100","caller":"api/api.go:70","msg":"Listen and serve error","error":"listen tcp :8080: bind: address already in use","stacktrace":"sharppay/cmd/api.(*APIServer).Start.func1\n\t/Users/ayo/Liberty/sharppay/cmd/api/api.go:70"}
+{"level":"info","ts":"2026-02-22T04:39:31.566+0100","caller":"db/sqlite.go:27","msg":"Successfully connected to SQLite database"}
+{"level":"info","ts":"2026-02-22T04:39:31.613+0100","caller":"db/schema.go:49","msg":"Database schema initialized successfully"}
+{"level":"info","ts":"2026-02-22T04:39:31.635+0100","caller":"api/api.go:74","msg":"Server started","addr":":8282"}
+{"level":"info","ts":"2026-02-22T04:56:40.371+0100","caller":"api/api.go:81","msg":"Shutting down server..."}
+{"level":"info","ts":"2026-02-22T04:56:40.387+0100","caller":"api/api.go:90","msg":"Server exiting"}
+{"level":"info","ts":"2026-02-22T04:56:46.624+0100","caller":"db/sqlite.go:27","msg":"Successfully connected to SQLite database"}
+{"level":"info","ts":"2026-02-22T04:56:46.627+0100","caller":"db/schema.go:49","msg":"Database schema initialized successfully"}
+{"level":"info","ts":"2026-02-22T04:56:46.628+0100","caller":"api/api.go:74","msg":"Server started","addr":":8282"}
+{"level":"info","ts":"2026-02-22T04:56:49.443+0100","caller":"api/api.go:81","msg":"Shutting down server..."}
+{"level":"info","ts":"2026-02-22T04:56:49.444+0100","caller":"api/api.go:90","msg":"Server exiting"}
+{"level":"info","ts":"2026-02-22T04:57:40.530+0100","caller":"db/sqlite.go:27","msg":"Successfully connected to SQLite database"}
+{"level":"info","ts":"2026-02-22T04:57:40.532+0100","caller":"db/schema.go:49","msg":"Database schema initialized successfully"}
+{"level":"info","ts":"2026-02-22T04:57:40.532+0100","caller":"api/api.go:82","msg":"Server started","addr":":8081"}
+{"level":"info","ts":"2026-02-22T04:57:47.920+0100","caller":"middleware/logger.go:23","msg":"Incoming request","status":200,"method":"GET","path":"/api/v1/health","query":"","ip":"::1","user-agent":"curl/8.7.1","latency":0.000295919}
+{"level":"info","ts":"2026-02-22T04:57:54.354+0100","caller":"db/sqlite.go:27","msg":"Successfully connected to SQLite database"}
+{"level":"info","ts":"2026-02-22T04:57:54.355+0100","caller":"db/schema.go:49","msg":"Database schema initialized successfully"}
+{"level":"info","ts":"2026-02-22T04:57:54.355+0100","caller":"api/api.go:82","msg":"Server started","addr":":8282"}
+{"level":"info","ts":"2026-02-22T04:57:58.860+0100","caller":"middleware/logger.go:23","msg":"Incoming request","status":400,"method":"POST","path":"/api/v1/wallet/fund/fail","query":"","ip":"::1","user-agent":"PostmanRuntime/7.51.1","latency":0.003189075}
+{"level":"info","ts":"2026-02-22T05:10:55.249+0100","caller":"api/api.go:89","msg":"Shutting down server..."}
+{"level":"info","ts":"2026-02-22T05:10:55.313+0100","caller":"api/api.go:98","msg":"Server exiting"}
+{"level":"info","ts":"2026-02-22T05:10:56.858+0100","caller":"db/sqlite.go:27","msg":"Successfully connected to SQLite database"}
+{"level":"info","ts":"2026-02-22T05:10:56.863+0100","caller":"db/schema.go:49","msg":"Database schema initialized successfully"}
+{"level":"info","ts":"2026-02-22T05:10:56.876+0100","caller":"api/api.go:82","msg":"Server started","addr":":8282"}
+{"level":"info","ts":"2026-02-22T05:11:09.079+0100","caller":"db/sqlite.go:27","msg":"Successfully connected to SQLite database"}
+{"level":"info","ts":"2026-02-22T05:11:09.080+0100","caller":"db/schema.go:49","msg":"Database schema initialized successfully"}
+{"level":"info","ts":"2026-02-22T05:11:09.081+0100","caller":"api/api.go:82","msg":"Server started","addr":":8282"}
+{"level":"fatal","ts":"2026-02-22T05:11:09.082+0100","caller":"api/api.go:78","msg":"Listen and serve error","error":"listen tcp :8282: bind: address already in use","stacktrace":"sharppay/cmd/api.(*APIServer).Start.func1\n\t/Users/ayo/Liberty/sharppay/cmd/api/api.go:78"}
+{"level":"info","ts":"2026-02-22T05:11:14.077+0100","caller":"middleware/logger.go:23","msg":"Incoming request","status":404,"method":"GET","path":"/api/v1/health","query":"","ip":"::1","user-agent":"curl/8.7.1","latency":0.00000075}
+{"level":"info","ts":"2026-02-22T05:11:14.116+0100","caller":"middleware/logger.go:23","msg":"Incoming request","status":200,"method":"GET","path":"/api/v1/system/log","query":"","ip":"::1","user-agent":"curl/8.7.1","latency":0.009728101}
+{"level":"info","ts":"2026-02-22T05:13:34.935+0100","caller":"api/api.go:89","msg":"Shutting down server..."}
+{"level":"info","ts":"2026-02-22T05:13:34.955+0100","caller":"api/api.go:98","msg":"Server exiting"}
+{"level":"info","ts":"2026-02-22T05:13:34.959+0100","caller":"db/sqlite.go:27","msg":"Successfully connected to SQLite database"}
+{"level":"info","ts":"2026-02-22T05:13:34.960+0100","caller":"db/schema.go:49","msg":"Database schema initialized successfully"}
+{"level":"info","ts":"2026-02-22T05:13:34.961+0100","caller":"api/api.go:85","msg":"Server started","addr":":8282"}
+{"level":"info","ts":"2026-02-22T05:14:24.334+0100","caller":"middleware/logger.go:23","msg":"Incoming request","status":401,"method":"GET","path":"/api/v1/transfer/simulate-error","query":"","ip":"::1","user-agent":"PostmanRuntime/7.51.1","latency":0.000663336}
+{"level":"info","ts":"2026-02-22T05:14:42.651+0100","caller":"middleware/logger.go:23","msg":"Incoming request","status":200,"method":"POST","path":"/api/v1/auth/login","query":"","ip":"::1","user-agent":"PostmanRuntime/7.51.1","latency":0.173505201}
+{"level":"error","ts":"2026-02-22T05:15:11.774+0100","caller":"controller/transfer_controller.go:93","msg":"Simulated transfer internal server error","error":"simulated fatal error in transfer processing","stacktrace":"sharppay/internal/controller.(*TransferController).SimulateError\n\t/Users/ayo/Liberty/sharppay/internal/controller/transfer_controller.go:93\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/Users/ayo/go/pkg/mod/github.com/gin-gonic/gin@v1.11.0/context.go:192\nsharppay/cmd/api.(*APIServer).Start.AuthMiddleware.func4\n\t/Users/ayo/Liberty/sharppay/internal/middleware/auth.go:44\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/Users/ayo/go/pkg/mod/github.com/gin-gonic/gin@v1.11.0/context.go:192\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/Users/ayo/go/pkg/mod/github.com/gin-gonic/gin@v1.11.0/recovery.go:92\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/Users/ayo/go/pkg/mod/github.com/gin-gonic/gin@v1.11.0/context.go:192\nsharppay/cmd/api.(*APIServer).Start.LoggerMiddleware.func3\n\t/Users/ayo/Liberty/sharppay/internal/middleware/logger.go:18\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/Users/ayo/go/pkg/mod/github.com/gin-gonic/gin@v1.11.0/context.go:192\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/Users/ayo/go/pkg/mod/github.com/gin-gonic/gin@v1.11.0/gin.go:689\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/Users/ayo/go/pkg/mod/github.com/gin-gonic/gin@v1.11.0/gin.go:643\nnet/http.serverHandler.ServeHTTP\n\t/Users/ayo/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-amd64/src/net/http/server.go:3301\nnet/http.(*conn).serve\n\t/Users/ayo/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-amd64/src/net/http/server.go:2102"}
+{"level":"info","ts":"2026-02-22T05:15:11.775+0100","caller":"middleware/logger.go:23","msg":"Incoming request","status":500,"method":"GET","path":"/api/v1/transfer/simulate-error","query":"","ip":"::1","user-agent":"PostmanRuntime/7.51.1","latency":0.003138819}
+{"level":"info","ts":"2026-02-22T05:17:08.344+0100","caller":"middleware/logger.go:23","msg":"Incoming request","status":200,"method":"GET","path":"/api/v1/system/log","query":"","ip":"::1","user-agent":"PostmanRuntime/7.51.1","latency":0.003876712}
+{"level":"INFO","timestamp":"2026-02-22T05:20:52.122+0100","caller":"db/sqlite.go:27","message":"Successfully connected to SQLite database"}
+{"level":"INFO","timestamp":"2026-02-22T05:20:52.122+0100","caller":"db/schema.go:49","message":"Database schema initialized successfully"}
+{"level":"INFO","timestamp":"2026-02-22T05:20:52.123+0100","caller":"api/api.go:85","message":"Server started","addr":":8082"}
+{"level":"INFO","timestamp":"2026-02-22T05:21:16.199+0100","caller":"middleware/logger.go:28","message":"Incoming request","source":"/api/v1/health","metadata":{"duration_ms":0.427253,"environment":"development","request_id":"","status_code":200}}
+{"level":"INFO","timestamp":"2026-02-22T05:22:12.770+0100","caller":"api/api.go:92","message":"Shutting down server..."}
+{"level":"INFO","timestamp":"2026-02-22T05:22:12.772+0100","caller":"api/api.go:101","message":"Server exiting"}
+{"level":"INFO","timestamp":"2026-02-22T05:23:22.465+0100","caller":"db/sqlite.go:27","message":"Successfully connected to SQLite database"}
+{"level":"INFO","timestamp":"2026-02-22T05:23:22.466+0100","caller":"db/schema.go:49","message":"Database schema initialized successfully"}
+{"level":"INFO","timestamp":"2026-02-22T05:23:22.466+0100","caller":"api/api.go:85","message":"Server started","addr":":8282"}
+{"level":"INFO","timestamp":"2026-02-22T05:23:34.011+0100","caller":"middleware/logger.go:28","message":"Incoming request","source":"/api/v1/system/log","metadata":{"duration_ms":0.981785,"environment":"development","request_id":"","status_code":200}}
+{"level":"INFO","timestamp":"2026-02-22T05:23:49.058+0100","caller":"api/api.go:92","message":"Shutting down server..."}
+{"level":"INFO","timestamp":"2026-02-22T05:23:49.059+0100","caller":"api/api.go:101","message":"Server exiting"}
+{"level":"INFO","timestamp":"2026-02-22T05:27:52.299+0100","caller":"db/sqlite.go:27","message":"Successfully connected to SQLite database"}
+{"level":"INFO","timestamp":"2026-02-22T05:27:52.304+0100","caller":"db/schema.go:49","message":"Database schema initialized successfully"}
+{"level":"INFO","timestamp":"2026-02-22T05:27:52.304+0100","caller":"api/api.go:82","message":"Server started","addr":":8282"}
+{"level":"INFO","timestamp":"2026-02-22T05:28:06.142+0100","caller":"middleware/logger.go:28","message":"Incoming request","source":"/api/v1/system/log","metadata":{"duration_ms":564.479033,"environment":"development","request_id":"","status_code":200}}
+{"level":"INFO","timestamp":"2026-02-22T05:31:33.446+0100","caller":"api/api.go:89","message":"Shutting down server..."}
+{"level":"INFO","timestamp":"2026-02-22T05:31:34.003+0100","caller":"api/api.go:98","message":"Server exiting"}
+{"level":"INFO","timestamp":"2026-02-22T05:31:42.569+0100","caller":"db/sqlite.go:27","message":"Successfully connected to SQLite database"}
+{"level":"INFO","timestamp":"2026-02-22T05:31:42.570+0100","caller":"db/schema.go:49","message":"Database schema initialized successfully"}
+{"level":"INFO","timestamp":"2026-02-22T05:31:42.571+0100","caller":"api/api.go:82","message":"Server started","addr":":8282"}
+{"level":"INFO","timestamp":"2026-02-22T05:35:43.112+0100","caller":"db/sqlite.go:27","message":"Successfully connected to SQLite database"}
+{"level":"INFO","timestamp":"2026-02-22T05:35:43.113+0100","caller":"db/schema.go:49","message":"Database schema initialized successfully"}
+{"level":"INFO","timestamp":"2026-02-22T05:35:43.113+0100","caller":"api/api.go:82","message":"Server started","addr":":8282"}
+{"level":"FATAL","timestamp":"2026-02-22T05:35:43.114+0100","caller":"api/api.go:78","message":"Listen and serve error","error":"listen tcp :8282: bind: address already in use","stacktrace":"sharppay/cmd/api.(*APIServer).Start.func1\n\t/Users/ayo/Liberty/sharppay/cmd/api/api.go:78"}
+{"level":"INFO","timestamp":"2026-02-22T05:36:10.728+0100","caller":"middleware/logger.go:28","message":"Incoming request","source":"/api/v1/system/log","metadata":{"duration_ms":286.556352,"environment":"development","request_id":"","status_code":200}}
+{"level":"INFO","timestamp":"2026-02-22T05:53:48.751+0100","caller":"db/sqlite.go:27","message":"Successfully connected to SQLite database"}
